@@ -22,6 +22,8 @@ The project focuses on integrating mechanical design, electronics, control logic
 - Build a user interface for system interaction.
 - Assemble, integrate and test the prototype.
 
+![Block diagram](block2.jpeg)
+
 ## 3. System Development
 
 The project involved the following development stages:
@@ -57,16 +59,17 @@ I was involved in the technical development of the project, including:
 ## 6. Project Documentation
 
 ### Mechanical Design
-Add CAD assembly, individual component and design images here.
+![CAD assembly](cad2.jpeg)
 
 ### Electronics & Circuit Development
-Add circuit diagrams, component layouts and assembly images here.
+![circuit diagrams](crt2.jpeg)
 
 ### System Interface
-Add screenshots of the user interface here.
+![user interface home screen](ESP32AGVStorageSystemInterface.png)
+![user interface control](AGV0.3ControlInterface)
 
 ### Prototype & Testing
-Add actual prototype photographs and testing images here.
+![prototype testing photograph](real.jpeg)
 
 ## 7. Project Outcome
 
