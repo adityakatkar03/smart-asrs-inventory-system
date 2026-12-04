@@ -1,5 +1,5 @@
 # smart-asrs-inventory-system
-Development of a Smart Automated Storage and Retrieval System for inventory management, storage monitoring and automated retrieval.
+Development of a Smart Automated Storage and Retrieval System for Optimized Inventory Management.
 # Smart ASRS for Optimized Inventory Management
 
 **Project Type:** Automated Storage and Retrieval System (ASRS)  
