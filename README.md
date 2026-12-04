@@ -65,8 +65,8 @@ I was involved in the technical development of the project, including:
 ![circuit diagrams](crt2.jpeg)
 
 ### System Interface
-![user interface home screen](ESP32AGVStorageSystemInterface.png)
-![user interface control](AGV0.3ControlInterface)
+![user interface home screen](home.png)
+![user interface control](Control.png)
 
 ### Prototype & Testing
 ![prototype testing photograph](real.jpeg)
